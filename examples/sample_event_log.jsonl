@@ -1,0 +1,10 @@
+{"ts": "2026-03-14T08:00:00Z", "event": "heartbeat", "mode": "paper", "component": "scheduler", "status": "ok", "note": "MOCK data for illustration only"}
+{"ts": "2026-03-14T08:00:02Z", "event": "data_fetch", "mode": "paper", "component": "collector", "symbol": "EXAMPLE-A", "rows": 240, "latency_ms": 118, "status": "ok"}
+{"ts": "2026-03-14T08:00:03Z", "event": "data_fetch", "mode": "paper", "component": "collector", "symbol": "EXAMPLE-B", "rows": 240, "latency_ms": 96, "status": "ok"}
+{"ts": "2026-03-14T08:00:05Z", "event": "signal_evaluated", "mode": "paper", "component": "research_module", "symbol": "EXAMPLE-A", "result": "no_action", "note": "logic omitted / mock"}
+{"ts": "2026-03-14T08:00:06Z", "event": "signal_evaluated", "mode": "paper", "component": "research_module", "symbol": "EXAMPLE-B", "result": "candidate", "note": "logic omitted / mock"}
+{"ts": "2026-03-14T08:00:07Z", "event": "paper_order_simulated", "mode": "paper", "component": "execution_abstraction", "symbol": "EXAMPLE-B", "side": "buy", "qty": 1.0, "fill": "simulated", "note": "no real order, no real capital"}
+{"ts": "2026-03-14T08:00:08Z", "event": "alert_sent", "mode": "paper", "component": "notifier", "channel": "telegram", "target": "chat_id=000000", "status": "ok", "note": "MOCK target"}
+{"ts": "2026-03-14T08:05:00Z", "event": "heartbeat", "mode": "paper", "component": "scheduler", "status": "ok"}
+{"ts": "2026-03-14T08:05:01Z", "event": "data_fetch", "mode": "paper", "component": "collector", "symbol": "EXAMPLE-C", "rows": 0, "latency_ms": 4001, "status": "retry", "note": "transient failure, backoff, fail-closed"}
+{"ts": "2026-03-14T08:05:12Z", "event": "data_fetch", "mode": "paper", "component": "collector", "symbol": "EXAMPLE-C", "rows": 240, "latency_ms": 130, "status": "ok"}

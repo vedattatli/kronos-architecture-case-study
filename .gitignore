@@ -1,0 +1,9 @@
+# This repo is documentation only, but keep it safe by default:
+# never commit a real environment file (only the *.example.env is tracked).
+.env
+
+# Noise
+__pycache__/
+*.pyc
+*.log
+.DS_Store
